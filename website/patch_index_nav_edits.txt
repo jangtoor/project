@@ -1,0 +1,39 @@
+<<<<<<<
+<header>
+  <h1 class="gradient-text">UFV FitZone</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="ethics.html">Ethics</a>
+    <a href="features.html">Features</a>
+    <a href="community.html">Community</a>
+    <a href="team.html">Team</a>
+    <a href="get-involved.html">Get Involved</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="workout.html">Workout</a>
+  </nav>
+</header>
+=======
+<header>
+  <h1 class="gradient-text">UFV FitZone</h1>
+  <nav class="nav-top">
+    <a href="index.html">Home</a>
+    <a href="ethics.html">Ethics</a>
+    <a href="features.html">Features</a>
+    <a href="team.html">Team</a>
+    <a href="get-involved.html">Get Involved</a>
+    <a href="workout.html">Workout</a>
+  </nav>
+  <nav class="nav-bottom">
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+</header>
+>>>>>>>

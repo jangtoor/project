@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UFV FitZone | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header with gradient title -->
+<header>
+  <h1 class="gradient-text">UFV FitZone</h1>
+  <nav class="nav-top">
+    <a href="index.html">Home</a>
+    <a href="ethics.html">Ethics</a>
+    <a href="features.html">Features</a>
+    <a href="team.html">Team</a>
+    <a href="get-involved.html">Get Involved</a>
+    <a href="workout.html">Workout</a>
+  </nav>
+  
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-content fade-section">
+    <h2>Where Fitness Meets Community </h2>
+    <p>Join the UFV FitZone — a place where movement, motivation, and mindfulness come together to empower you and your peers.</p>
+    <a href="get-involved.html" class="btn">Join Now</a>
+  </div>
+</section>
+
+<!-- Main Container with glass effect -->
+<div class="container glass-card fade-section">
+  <section>
+    <h2>Welcome to Saksham's Fitness app </h2>
+    <p>Where Fitness Meets Philosophy… and Kevin (Chacha) Still Tries to Avoid Working Out..</p>
+    <p>By using this App, you can track workouts done, participate , and support UFV’s local initiatives.</p>
+    <a href="about.html" class="btn">Learn More</a>
+  </section>
+</div>
+
+<!-- Footer -->
+<footer>
+  <nav class="nav-bottom">
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" id="logoutBtnFooter">Logout</a>
+  </nav>
+  <nav class="nav-bottom">
+    <a href="about.html">About</a>
+    <a href="community.html">Community</a>
+    <a href="faq.html">FAQ</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+  <p>© 2025 UFV FitZone | Created by UFV Students</p>
+</footer>
+
+<!-- Fade-in scroll animation -->
+<script>
+  const sections = document.querySelectorAll('.fade-section');
+  const revealOnScroll = () => {
+    const triggerBottom = window.innerHeight * 0.85;
+    sections.forEach(section => {
+      const top = section.getBoundingClientRect().top;
+      if (top < triggerBottom) {
+        section.classList.add('visible');
+      }
+    });
+  };
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+</script>
+
+</body>
+</html>
